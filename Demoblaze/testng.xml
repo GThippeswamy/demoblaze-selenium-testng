@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Automation Suite" parallel="false">
+
+    <test name="Demoblaze Tests">
+        <classes>
+            <class name="com.demoblaze.Tests.LoginTest"/>
+            <class name="com.demoblaze.Tests.SignupTest"/>
+            <class name="com.demoblaze.Tests.ProductTest"/>
+            <class name="com.demoblaze.Tests.CartTest"/>
+        </classes>
+    </test>
+
+</suite>
